@@ -13,7 +13,6 @@ Table of Contents
 # III. How it works
 ## 3.1 Where does Saturn's Ring fit in the world of organizations
 ## 3.2 Main differences vs traditional types of organizations (Green, Orange and older)
-## 3.3 What is Saturn's Ring focusing on
 
 # IV. What it is not
 
@@ -58,10 +57,22 @@ It can work in a collaborative and remote way, offering transparent development 
 In a Ring, you can: Represent your own interest in the Ring; Balance your environment by adding experienced individuals and companies; Share your knowledge with your fellow Ringers; Create different Rings to express your diverse interests; Benefit from transparency to receive equal opportunities of growth.
 
 ## 3.1 Where does Saturn's Ring fit in the world of organizations
+
+Saturn's Ring is a "TEAL" type of organization, based on the definition that Frederick Laloux proposes in his work, "Reinventing Organizations". The 3 principles of Teal (Self Management, Evolutionary Purpose, Wholeness) are the base of the project's values and set directions mentioned until now. The working relations between partners (Individuals or company - entities formed by individuals) are meant to reproduce an "ecosystem" frame of reference based on self-management, evolution purpose of the Ring in sync with the evolution of its participants (Ringers) and a wholeness experience that makes our day-by-day work enjoyable. All the principles of Saturn's Ring and the design are done with this in mind.
+
 ## 3.2 Main differences vs traditional types of organizations (Green, Orange and older)
-## 3.3 What is Saturn's Ring focusing on
+
+The main differences are on the way this whole project is built, having the focus on: 
+individuals and teal organizations, not traditional organizations;
+evolution, not profit;
+self-management, not directive type of environment;
+human-centric, not capital-centric;
+decentralized, not pyramidal;
+context, not control.
 
 # IV. What it is not
+
+It is not a freelance platform, a different LinkedIn network, or an Amazon for services.
 
 # V. The Ringers
 
