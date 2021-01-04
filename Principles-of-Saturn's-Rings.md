@@ -83,9 +83,18 @@ Companies: Find trusted Talent for collaborations!
 Have long term relationships with your working partners; Being in an environment that facilitates growth based on your principles and values; Acting in a system that stays neutral -(eg.: no paid visibility); Possibility to find new communities and new Talent.
 
 ## 5.1 When could it bring value
+
+At any moment when an individual feel restricted in doing what he/she loves, feels restricted in activity or pursuing doing and developing in that activity; when someone loves doing something but not in the environment it is needed to be done; when creativity is killed by administration; when complexity doesn't need to be complicated.
+
 ## 5.2 Who can join and be in a ring
+
+Any individual that does a certain activity for which he can be paid, finds himself/herself in the above scenario and in what the Principles of Saturn's Ring stand for.
+
 ## 5.3 Types of roles in a Ring frame of reference
+
+Any Ring can define its own roles, based on its desires, evolution purpose, activity background, etc.
+No "administrative" or "power centralization" role is recommended! Roles that can assure different administrative functions can be of help, but only if they do not capture power or represents other roles and individuals (even if those roles would agree to it).
 
 # VI. How can Saturn's Ring be implemented
 
-ISO Standard construction - How?
+ISO Standard construction - How? To be continued after more experience points are gained.
